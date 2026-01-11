@@ -1,0 +1,250 @@
+.home_navtop {
+  background-color: white;
+}
+
+.home_nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  background-color: white;
+}
+
+.home_nav_head,
+.home_nav_head {
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+  font-family: "Lato";
+  cursor: pointer;
+}
+
+.home_navtop_links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.home_nav_newannouncement {
+  padding: 0 1rem;
+  /* cursor: pointer; */
+}
+
+.home_navbelow {
+  margin-top: 1rem;
+  background-color: white;
+  padding: 1.5rem 1.7rem 0 1.7rem;
+  display: flex;
+  flex-direction: column;
+  border-left: 5px solid #2164e8;
+}
+
+.all_announcements {
+  width: 100%;
+  padding: 1rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.all_announcements_link {
+  color: #2164e8;
+  font-weight: 400;
+  font-size: 14px;
+  font-family: "Lato";
+  cursor: pointer;
+  padding: 0 1rem;
+}
+
+.home_announcements {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.home_announcement {
+  height: 15rem;
+  background-color: white;
+  flex-grow: 1;
+
+  margin: 1rem 0 0 0;
+}
+
+.home_announcement_head {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.25rem;
+}
+
+.home_announcement_heading {
+  padding: 0 0.5rem;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: "Lato";
+  color: #353b47;
+}
+
+.jobs_approved {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.registered_companies,
+.registered_students {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.jobs_approved_view,
+.registered_students_verify {
+  width: 100%;
+  color: #2164e8;
+  font-weight: 400;
+  font-size: 12px;
+  font-family: "Lato";
+  display: flex;
+  justify-content: flex-end;
+  padding: 1rem 1.5rem;
+  cursor: pointer;
+}
+
+.jobs_approved_circle {
+  height: 7rem;
+  width: 7rem;
+
+  margin: auto;
+}
+
+.download_links {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 1.2rem;
+}
+
+.download_link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #eff6fc;
+  padding: 0.5rem 0.75rem;
+  font-size: 12px;
+  font-weight: 400;
+  font-family: "Lato";
+  cursor: pointer;
+  color: #353b47;
+  margin-bottom: 1rem;
+}
+
+.registered_students_count,
+.registered_companies_count {
+  width: 100%;
+  display: flex;
+  padding: 2.2rem 0rem;
+}
+
+.registered_students_totalhead,
+.registered_companies_totalhead {
+  display: flex;
+  margin: auto;
+  align-items: center;
+}
+
+.registered_students_total,
+.registered_students_totalcount,
+.registered_companies_total,
+.registered_companies_totalcount {
+  font-size: 32px;
+  font-weight: 600;
+  font-family: "Lato";
+  color: #107c10;
+  padding: 0 0.4rem;
+}
+
+@media (max-width: 700px) {
+  .home_navtop_links {
+    display: flex;
+    flex-direction: column;
+  }
+  .home_nav {
+    width: 100%;
+    margin-bottom: 0.75rem;
+  }
+  .home_nav_head {
+    width: 50%;
+    font-size: 5px;
+  }
+  .home_nav_newannouncement {
+    width: 100%;
+    margin-bottom: 0.75rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .home_announcements {
+    flex-direction: column;
+  }
+
+  .home_navtop_links {
+    display: flex;
+    flex-direction: column;
+  }
+  .home_nav {
+    width: 100%;
+    margin-bottom: 0.75rem;
+  }
+  .home_nav_head {
+    font-size: 5px;
+    padding: 0.5rem 0.25rem;
+  }
+  .home_nav_newannouncement {
+    width: 100%;
+    margin-bottom: 0.75rem;
+    padding: 0 0.3rem;
+  }
+}
+
+@media (max-width: 450px) {
+  .home_navtop > p {
+    font-size: 1.75rem;
+  }
+  .home_announcements {
+    flex-direction: column;
+  }
+
+  .home_navtop_links {
+    display: flex;
+    flex-direction: column;
+  }
+  .home_nav {
+    width: 100%;
+    flex-direction: column;
+    margin-bottom: 0.75rem;
+    padding: 0 1rem;
+  }
+  .home_nav_head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    font-size: 5px;
+    padding: 0.5rem 0.25rem;
+  }
+  .home_nav_newannouncement {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 0.75rem;
+    padding: 0 0.3rem;
+  }
+}

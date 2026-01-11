@@ -1,0 +1,241 @@
+.schooling_page {
+  width: 100%;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.schooling_page_schooldetails {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.schooling_page_10_1_input_error,
+.schooling_page_12_1_input_error {
+  color: red;
+}
+
+.schooling_page_10 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 50%;
+  padding: 1rem 0;
+}
+
+.schooling_page_10_heading {
+  font-family: "Lato";
+  font-size: 20px;
+  font-weight: 600;
+  color: #1e2532;
+  width: 100%;
+}
+
+.schooling_page_10_1_input {
+  min-width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 1rem 0;
+}
+
+.schooling_page_10_1_input > label {
+  font-family: "Lato";
+  font-size: 14px;
+  font-weight: 600;
+  width: 100%;
+  margin-bottom: 0.2rem;
+  color: #353b47;
+}
+
+.schooling_page_10_1_input_input {
+  border: 1px solid #767a81;
+  border-radius: 0.2rem;
+  padding: 0.3rem 0.4rem;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Lato";
+  width: 60%;
+}
+
+.schooling_page_12 {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 50%;
+  padding: 1rem 0;
+}
+
+.schooling_page_12_heading {
+  font-family: "Lato";
+  font-size: 20px;
+  font-weight: 600;
+  color: #1e2532;
+  width: 100%;
+}
+
+.schooling_page_12_1_input {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 1rem 0;
+}
+
+.schooling_page_12_1_input > label {
+  font-family: "Lato";
+  font-size: 14px;
+  font-weight: 600;
+  color: #353b47;
+  width: 100%;
+  margin-bottom: 0.2rem;
+}
+
+.schooling_page_12_1_input_input {
+  border: 1px solid #767a81;
+  border-radius: 0.2rem;
+  padding: 0.3rem 0.4rem;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Lato";
+  width: 60%;
+}
+
+.schooling_page_save {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+}
+
+.schooling_page_gap {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 1rem 0;
+}
+
+.schooling_page_gap_heading {
+  font-family: "Lato";
+  font-size: 20px;
+  font-weight: 600;
+  color: #1e2532;
+  width: 100%;
+}
+
+.schooling_page_gap_year {
+  width: 100%;
+}
+
+.schooling_page_gap_input {
+  border-radius: 0.2rem;
+  font-size: 0.8rem;
+  width: 60%;
+}
+
+.schooling_page_gap_input > label {
+  margin-bottom: 2rem;
+  font-family: "Lato";
+  font-size: 14px;
+  font-weight: 600;
+  color: #353b47;
+  width: 100%;
+}
+
+.schooling_page_gap_input_textarea {
+  border: 1px solid #767a81;
+  border-radius: 0.2rem;
+  padding: 0.3rem 0.4rem;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Lato";
+  width: 100%;
+  resize: none;
+}
+
+.select_styling :global(.react-select__control) {
+  border: 1px solid #767a81;
+  font-size: 16px;
+  font-family: "Lato";
+  font-weight: 400;
+}
+
+.select_styling :global(.react-select__control:hover) {
+  border-color: blue;
+}
+
+.schooling_page_save {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+}
+
+.schooling_page_save_button {
+  width: 8rem;
+  border: none;
+  background-color: #2164e8;
+  font-family: "Lato";
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  padding: 0.4rem 0.9rem;
+  border-radius: 0.2rem;
+}
+
+@media screen and (max-width: 900px) {
+  .schooling_page_10_1_input_input,
+  .schooling_page_12_1_input_input {
+    width: 70%;
+  }
+  .schooling_page_gap_input {
+    width: 70%;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .schooling_page_schooldetails {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  .schooling_page_10,
+  .schooling_page_12,
+  .schooling_page_gap {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .schooling_page_10_1_input_input,
+  .schooling_page_12_1_input_input {
+    width: 90%;
+  }
+  .schooling_page_gap_input {
+    width: 90%;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .schooling_page_10_1_input_input,
+  .schooling_page_12_1_input_input {
+    width: 100%;
+  }
+  .schooling_page_gap_input {
+    width: 100%;
+  }
+}

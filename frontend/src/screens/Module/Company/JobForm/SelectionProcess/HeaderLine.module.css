@@ -1,0 +1,21 @@
+.heading {
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 24px;
+    display: flex;
+    align-items: center;
+    color: #1E2532;
+    flex: none;
+    order: 0;
+}
+
+.line{
+    height: 1px;
+    background: #BABABB;
+    flex: none;
+    order: 1;
+    flex-grow: 0;
+    width: 100%;
+}

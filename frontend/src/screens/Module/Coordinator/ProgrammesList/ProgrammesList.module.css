@@ -1,0 +1,15 @@
+.heading {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 10px;
+    background: #FFFFFF;
+    border-bottom: 1px solid #E8E9EA;
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 40px;
+    color: #1E2532;
+}

@@ -1,0 +1,6 @@
+.env.production
+.env.production.save
+build_old
+node_modules/*
+.adminbro/*
+logs/*

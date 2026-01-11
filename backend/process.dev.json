@@ -1,0 +1,37 @@
+{
+  "apps":[
+    {
+      "name": "Placements app",
+      "script": "./app.js",
+      "env": {
+       "DB_TYPE":"CMS",
+        "NODE_ENV": "production",
+        "DATABASE_URL":
+          "mongodb://tnpiitgdb:v9h0RDTTgZFAw1dMuwy6q5n2NnZCsLUdl3g6YknWefnhHoISX8KWAz053hkbu7zeRhwU4AOTxLevZ8kjCuvJwQ==@tnpiitgdb.mongo.cosmos.azure.com:10255/Placements2022?ssl=true&retrywrites=false&replicaSet=globaldb&maxIdleTimeMS=120000&appName=@tnpiitgdb@",
+        "APP_PORT": "8080",
+        "BASE_URL": "tnp/api",
+        "SESSION_SECRET": "PLACEMENT_PORTAL_IITG_SECRET",
+        "OUTLOOK_CLIENT_ID": "915adc27-6333-4b6b-b6d9-a635aee00ed5",
+        "OUTLOOK_CLIENT_SECRET": "aiB8Q~X-~IuCDrM31Q9hSx0AUjTdUZLce1z.8duY",
+        "GOOGLE_CLIENT_ID":
+          "387836734702-b6pisvq0icteomjn62u92j9kkjqm9941.apps.googleusercontent.com",
+        "GOOGLE_CLIENT_SECRET": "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",
+        "JWT_SECRET": "PLACEMENT_PORTAL_IITG_SECRET",
+        "AUTH_REDIRECT": "https://online.iitg.ac.in/tnp/",
+        "FRONTEND_URL": "https://online.iitg.ac.in/tnp/",
+        "OAUTH_CALLBACK_BASEURL": "https://online.iitg.ac.in/",
+        "FD_BASEURL": "/tnp",
+        "ADMIN_EMAIL": "web_swc@iitg.ac.in",
+        "ADMIN_PASS": "teamplacementsadminyo8Hdbs",
+        "PLACEMENT_EMAIL": "placement@iitg.ac.in",
+        "PLACEMENT_GROUP": "Grp_eventschedulerswc@iitg.ac.in",
+        "EMAIL_USER": "web_swc@iitg.ac.in",
+        "EMAIL_PASSWORD": "3k1WNyo8Hdbs",
+        "SESSIONS_DB":"mongodb+srv://swciit:swciitghy@cluster0.xau6msc.mongodb.net/?retryWrites=true&w=majority"
+      },
+      "instances": 3,
+      "exec_mode": "cluster",
+      "max_memory_restart": "1G"
+    }
+  ]
+}

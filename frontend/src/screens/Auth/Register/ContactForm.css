@@ -1,0 +1,46 @@
+.tel-input{
+  padding-left: 0.5rem;
+  padding-right: 0.5rem; 
+  height: 2.5rem; 
+  border-radius: 0.25rem; 
+  border-width: 1px; 
+  width: 100%;
+  --tw-border-opacity: 1;
+  border-color: rgb(100 116 139 / var(--tw-border-opacity));
+}
+
+.tel-input:focus{
+  outline: none;
+  --tw-border-opacity: 1;
+  border-color: rgb(100 116 139 / var(--tw-border-opacity));
+  padding-left: 0.5rem;
+  padding-right: 0.5rem; 
+}
+.flag-container .selected-flag {
+  display: flex !important;
+  flex-direction: row;
+  justify-items: center;
+}
+
+.tel-wrapper .flag-container .selected-flag .iti-flag{
+  display:none
+}
+
+.tel-wrapper .flag-container .selected-flag {
+  width:4rem !important;
+}
+
+.intl-tel-input.allow-dropdown.separate-dial-code .selected-dial-code {
+  display: table-cell;
+  vertical-align: middle;
+  padding-left: 0 !important;
+}
+
+.intl-tel-input .flag-container .arrow {
+  font-size: 0.5rem;
+  vertical-align: middle;
+}
+
+.intl-tel-input.allow-dropdown.separate-dial-code.iti-sdc-3 input, .intl-tel-input.allow-dropdown.separate-dial-code.iti-sdc-3 input[type=text], .intl-tel-input.allow-dropdown.separate-dial-code.iti-sdc-3 input[type=tel]{
+  padding-left: 4.5rem !important;
+}

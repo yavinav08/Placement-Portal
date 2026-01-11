@@ -1,0 +1,40 @@
+.btn{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 6px 16px;
+    gap: 8px;
+    height: 32px;
+    background: #2164E8;
+    border-radius: 2px;
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    display: flex;
+    align-items: center;
+    color: #FFFFFF;
+} 
+
+.btn2{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 6px 16px;
+    gap: 8px;
+    height: 32px;
+    background: #FFFFFF;
+    border-radius: 2px;
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    display: flex;
+    align-items: center;
+    color: #2B88D8;
+    border: 1px solid #2B88D8;
+}

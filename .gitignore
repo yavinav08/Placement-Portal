@@ -1,0 +1,7 @@
+backend/node_modules
+backend/uploads
+backend/logs
+backend/process.json
+backend/env.production.save
+
+

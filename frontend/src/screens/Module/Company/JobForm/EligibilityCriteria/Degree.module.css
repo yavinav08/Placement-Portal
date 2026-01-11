@@ -1,0 +1,46 @@
+.name{
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    color: #1B212D;
+}
+
+.checkbox{
+    border: 1px solid #494D57;
+    border-radius: 2px;
+    width: 20px;
+    height: 20px;
+}
+
+.text{
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #494D57;
+}
+
+.cpi{
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+    display: flex;
+    color: #353B47;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0px 4px;
+    gap: 8px;
+    width: 90px;
+    height: 20px;
+    border-bottom: 0.5px solid #626670;
+}
+
+.cpi:focus{
+    border: none;
+}

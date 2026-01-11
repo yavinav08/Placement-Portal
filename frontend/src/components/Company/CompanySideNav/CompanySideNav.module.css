@@ -1,0 +1,22 @@
+.profile_nav {
+  display: flex;
+  width: 100%;
+  align-items: stretch;
+  justify-content: space-evenly;
+  border-bottom: 1px solid #d1d5db;
+  overflow: auto;
+  background-color: white;
+}
+
+.profile_nav_heading {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  padding: 0.4rem 1rem;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: "Lato";
+  cursor: pointer;
+  flex-wrap: wrap;
+  word-wrap: break-word;
+}

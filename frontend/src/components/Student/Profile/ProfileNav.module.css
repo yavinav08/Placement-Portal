@@ -1,0 +1,16 @@
+.profile_nav {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #d1d5db;
+    overflow: auto;
+}
+
+.profile_nav_heading {
+    padding: 0.4rem 1rem;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: "Lato";
+    cursor: pointer;
+    flex-wrap: wrap;
+    word-wrap: break-word;
+}

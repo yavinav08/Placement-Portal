@@ -1,0 +1,130 @@
+.course_page {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 0 1rem;
+  min-height: 100vh;
+}
+
+.course_info {
+  display: flex;
+  justify-content: space-between;
+
+  width: 100%;
+  padding: 1rem 0;
+}
+
+.course {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 1.5rem;
+  background-color: white;
+  box-shadow: 0px 0.3px 0.9px rgba(27, 33, 45, 0.1),
+    0px 1.6px 3.6px rgba(27, 33, 45, 0.13);
+}
+
+.course_heading {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  word-wrap: break-word;
+}
+
+.heading1 {
+  font-size: 28px;
+  font-family: "Lato";
+  font-weight: 600;
+  color: #1e2532;
+}
+
+.extra_infos {
+  background-color: white;
+  width: 28%;
+  display: flex;
+  flex-direction: column;
+  padding: 1.8rem 1.5rem;
+  align-items: center;
+  height: fit-content;
+  box-shadow: 0px 0.3px 0.9px rgba(27, 33, 45, 0.1),
+    0px 1.6px 3.6px rgba(27, 33, 45, 0.13);
+}
+
+.extra_info {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.info1,
+.info2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  word-wrap: break-word;
+  flex-wrap: wrap;
+  font-size: 12px;
+  font-family: "Lato";
+  font-weight: 400;
+  color: #494d57;
+}
+
+.viewcourse {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 1.5rem 0 0 0;
+}
+
+.viewcourse_button {
+  width: 12rem;
+  border: none;
+  background-color: #2164e8;
+  font-family: "Lato";
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  padding: 0.3rem 0.4rem;
+  border-radius: 0.1rem;
+}
+
+.course_table_heading {
+  font-size: 20px;
+  font-family: "Lato";
+  font-weight: 600;
+  color: #1e2532;
+  padding: 1.2rem 0 0.6rem 0;
+}
+
+.course_table {
+  font-family: "Lato";
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.course_table_info {
+  width: 100%;
+}
+
+.course_th {
+  background-color: #eff6fc;
+
+  border: 1px solid #dddddd;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: "Lato";
+  color: #1e2532;
+  text-align: left;
+  padding: 0.4rem 1rem 1rem 1rem;
+}
+
+.course_td {
+  border: 1px solid #dddddd;
+  font-size: 14px;
+  font-weight: 400;
+  font-family: "Lato";
+  color: #494d57;
+  text-align: left;
+  padding: 0.4rem 1rem 1rem 1rem;
+}

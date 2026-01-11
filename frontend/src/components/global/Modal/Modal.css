@@ -1,0 +1,56 @@
+.active-modal {
+  overflow-y: hidden;
+}
+
+.modal,
+.overlay {
+  width: 100vw;
+  z-index: 100000;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  position: fixed;
+}
+
+.overlay {
+  background: rgba(49, 49, 49, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.modal-content {
+  line-height: 1.4;
+  background: white;
+  padding: 24px;
+  border-radius: 0.2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content_header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-content_title {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 3px;
+  font-family: "Lato";
+  color: #1b212d;
+}
+
+.modal-content_cotents {
+  width: 100%;
+  overflow: auto;
+}
+
+.close_modal {
+  padding: 0 0 0 0.8rem;
+}

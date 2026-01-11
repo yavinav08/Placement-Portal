@@ -1,0 +1,163 @@
+.basic_info_page {
+  width: 100%;
+  padding: 1.5rem;
+}
+
+.basic_info_details_name {
+  width: 100%;
+}
+
+.basic_info_details_name_label {
+  width: 100%;
+  font-family: "Lato";
+  font-size: 14px;
+  font-weight: 600;
+  color: #353b47;
+  padding: 0.2rem 0;
+}
+
+.basic_info_details_extraDetails_1_input_error {
+  color: red;
+}
+
+.basic_info_details_name_value {
+  width: 100%;
+  font-family: "Lato";
+  font-size: 28px;
+  font-weight: 600;
+  padding: 0.2rem 0;
+  color: #1e2532;
+}
+
+.basic_info_details_extraDetails {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  padding: 1rem 0;
+  width: 100%;
+}
+
+.basic_info_details_extraDetails_1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 80%;
+  margin-bottom: 2rem;
+}
+
+.basic_info_details_extraDetails_1_input {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.basic_info_details_cv_drive_link_input {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.basic_info_details_extraDetails_1_input>label {
+  font-family: "Lato";
+  font-size: 14px;
+  font-weight: 600;
+  columns: #353b47;
+  width: 100%;
+  margin-bottom: 0.2rem;
+}
+
+.basic_info_details_extraDetails_1_input_input {
+  border: 1px solid #767a81;
+  border-radius: 0.2rem;
+  padding: 0.3rem 0.4rem;
+  font-size: 16px;
+  font-family: "Lato";
+  font-weight: 400;
+  width: 100%;
+}
+
+.select_styling :global(.react-select__control) {
+  border: 1px solid #767a81;
+  font-size: 16px;
+  font-family: "Lato";
+  font-weight: 400;
+}
+
+.select_styling :global(.react-select__control:hover) {
+  border-color: blue;
+}
+
+.basic_info_details_save {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+}
+
+.basic_info_details_save_button {
+  width: 10rem;
+  border: none;
+  background-color: #2164e8;
+  font-family: "Lato";
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  padding: 0.4rem 0.9rem;
+  border-radius: 0.2rem;
+}
+
+@media screen and (max-width: 800px) {
+  .basic_info_details_extraDetails_1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0;
+  }
+
+  .basic_info_details_extraDetails_1_input {
+    min-width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-bottom: 1rem;
+  }
+
+  .basic_info_details_extraDetails_1_input>label {
+    width: 100%;
+  }
+
+  .basic_info_details_extraDetails_1_input_input {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .basic_info_details_extraDetails_1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0;
+    width: 100%;
+  }
+
+  .basic_info_details_extraDetails_1_input {
+    min-width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    margin-bottom: 1rem;
+  }
+
+  .basic_info_details_extraDetails_1_input>label {
+    width: 100%;
+  }
+
+  .basic_info_details_extraDetails_1_input_input {
+    width: 100%;
+  }
+}

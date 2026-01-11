@@ -1,0 +1,101 @@
+.address_page {
+  width: 100%;
+  padding: 1.5rem;
+}
+
+.address_page_extradetails {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.address_page_details_1_input_error {
+  color: red;
+}
+
+.address_page_details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 50%;
+  margin-bottom: 2rem;
+}
+
+.address_page_details_1_input {
+  min-width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.address_page_details_1_input > label {
+  font-family: "Lato";
+  font-size: 14px;
+  font-weight: 600;
+  width: 100%;
+  margin-bottom: 0.2rem;
+}
+
+.address_page_details_1_input_input {
+  border: 1px solid #767a81;
+  border-radius: 0.2rem;
+  padding: 0.3rem 0.4rem;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Lato";
+  width: 100%;
+}
+
+.address_page_details_1_input_textarea {
+  border: 1px solid #767a81;
+  border-radius: 0.2rem;
+  padding: 0.3rem 0.4rem;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Lato";
+  width: 100%;
+  resize: none;
+}
+
+.address_page_details_1_input_error {
+}
+
+.address_page_details_save {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+}
+
+.address_page_details_save_button {
+  width: 8rem;
+  border: none;
+  background-color: #2164e8;
+  font-family: "Lato";
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  padding: 0.4rem 0.9rem;
+  border-radius: 0.2rem;
+}
+
+@media screen and (max-width: 900px) {
+  .address_page_details {
+    width: 70%;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .address_page_details {
+    width: 90%;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .address_page_details {
+    width: 100%;
+  }
+}

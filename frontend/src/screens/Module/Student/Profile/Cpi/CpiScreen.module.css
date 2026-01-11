@@ -1,0 +1,120 @@
+.cpi_page {
+  width: 100%;
+  padding: 1.5rem;
+}
+
+.cpi_page_heading {
+  width: 100%;
+  padding: 0.2rem 0;
+}
+
+.cpi_page_heading > h3 {
+  width: 100%;
+  font-size: 14px;
+  font-weight: 600;
+  color: #353b47;
+  font-family: "Lato";
+}
+
+.cpi_page_sem_cpi {
+  width: 100%;
+  font-weight: 600;
+  font-family: "Lato";
+  font-size: 32px;
+}
+
+.cpi_page_cpidetails {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: space-between;
+
+  width: 100%;
+  /* padding: 2rem 0; */
+}
+
+.cpi_page_semspi {
+  padding: 1rem 0;
+}
+
+.cpi_page_sem {
+  width: 100%;
+  font-family: "Lato";
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.cpi_page_sem_spi {
+  width: 100%;
+  font-family: "Lato";
+  font-weight: 400;
+  font-size: 18px;
+  color: #1e2532;
+  padding: 2px;
+}
+
+.wrongcpi {
+  width: 100%;
+  font-family: "Lato";
+  display: flex;
+  align-items: center;
+}
+
+.wrongcpi_image {
+  margin-right: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.wrongcpi_image > img {
+  width: 16px;
+  height: 16px;
+  color: #494d57;
+}
+
+.wrongcpi_email {
+  word-wrap: break-word;
+  font-size: 14px;
+  font-family: "Lato";
+  font-weight: 400;
+  color: #353b47;
+}
+
+.wrongcpi_email > a {
+  color: #2164e8;
+  font-size: 14px;
+  font-family: "Lato";
+  font-weight: 400;
+}
+.basic_info_details_save {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+}
+
+.basic_info_details_save_button {
+  width: 8rem;
+  border: none;
+  background-color: #2164e8;
+  font-family: "Lato";
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  padding: 0.4rem 0.9rem;
+  border-radius: 0.2rem;
+}
+.basic_info_details_save_button:disabled {
+  width: 8rem;
+  border: none;
+  background-color: #cccccc;;
+  font-family: "Lato";
+  font-size: 14px;
+  font-weight: 600;
+  color: gray;
+  padding: 0.4rem 0.9rem;
+  border-radius: 0.2rem;
+}
+

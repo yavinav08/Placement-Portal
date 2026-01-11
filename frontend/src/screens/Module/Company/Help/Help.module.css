@@ -1,0 +1,270 @@
+.help_page {
+  width: 100%;
+  padding: 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.help_above {
+  display: flex;
+  flex-direction: column;
+
+  width: 100%;
+  background-color: white;
+  padding: 0.3rem 1rem;
+}
+
+.help_above_heading {
+  font-size: 32px;
+  font-weight: 600;
+  color: #1e2532;
+  font-family: "Lato";
+  padding: 0.3rem 0;
+}
+
+.help_above_info {
+  font-size: 14px;
+  font-weight: 600;
+  color: #494d57;
+  font-family: "Lato";
+  padding: 0.75rem 0;
+}
+
+.help_page_extradetails {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 100%;
+  padding: 0.75rem 0;
+}
+
+.help_subject {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.help_subject_input {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.help_subject_input > label {
+  font-family: "Lato";
+  font-size: 14px;
+  font-weight: 600;
+  color: #353b47;
+  width: 100%;
+  margin-bottom: 0.2rem;
+}
+
+.help_subject_input_input {
+  border: 1px solid #767a81;
+  border-radius: 0.2rem;
+  padding: 0.3rem 0.4rem;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Lato";
+  width: 60%;
+}
+
+.help_query {
+  width: 100%;
+}
+
+.help_querydetails {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.help_querydetails > label {
+  font-family: "Lato";
+  font-size: 14px;
+  font-weight: 600;
+  color: #353b47;
+  width: 100%;
+  margin-bottom: 0.2rem;
+}
+
+.help_query_textarea {
+  border: 1px solid #767a81;
+  border-radius: 0.2rem;
+  padding: 0.3rem 0.4rem;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Lato";
+  width: 60%;
+  resize: none;
+}
+
+.submitquery {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  padding: 0.75rem 0;
+}
+
+.submitquery_button {
+  width: 8rem;
+  border: none;
+  background-color: #2164e8;
+  font-family: "Lato";
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+  padding: 0.4rem 0.9rem;
+  border-radius: 0.2rem;
+}
+
+.help_below {
+  width: 100%;
+  padding: 1.5rem 0 1rem 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.help_below_nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+  background-color: white;
+  margin-bottom: 1rem;
+}
+
+.help_below_nav_head,
+.help_below_nav_head {
+  font-weight: 600;
+  font-family: "Lato";
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.help_below_div {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  height: 13.5rem;
+  margin-bottom: 1rem;
+}
+
+.help_below_contact {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background-color: white;
+  margin-top: 0.2rem;
+  margin-bottom: 0.2rem;
+  padding: 0.75rem 1rem;
+}
+
+.help_below_contact_div1 {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  word-wrap: break-word;
+}
+
+.help_below_contact_div2,
+.help_below_contact_div3 {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.contact_name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e2532;
+  font-family: "Lato";
+}
+
+.contact_branch {
+  font-size: 14px;
+  font-weight: 400;
+  color: #8d9096;
+  font-family: "Lato";
+}
+
+.contact_number,
+.contact_email {
+  font-size: 14px;
+  font-weight: 400;
+  color: #1e2532;
+  font-family: "Lato";
+}
+
+.query {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  background-color: white;
+  margin-top: 0.2rem;
+  margin-bottom: 0.2rem;
+  padding: 0.5rem 1rem;
+}
+
+.query_info {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  word-wrap: break-word;
+}
+
+.query_title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #353b47;
+  font-family: "Lato";
+  margin-bottom: 0.2rem;
+}
+
+.query_date {
+  font-size: 14px;
+  font-weight: 400;
+  color: #494d57;
+  font-family: "Lato";
+}
+
+.query_content {
+  font-size: 14px;
+  font-weight: 400;
+  color: #494d57;
+  font-family: "Lato";
+}
+
+@media (max-width: 1300px) {
+  .help_subject_input_input {
+    width: 70%;
+  }
+  .help_query_textarea {
+    width: 70%;
+  }
+}
+
+@media (max-width: 1100px) {
+  .help_subject_input_input {
+    width: 75%;
+  }
+  .help_query_textarea {
+    width: 75%;
+  }
+}

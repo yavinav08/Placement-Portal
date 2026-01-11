@@ -1,0 +1,54 @@
+.topnavmenu {
+    background :none;
+    width: 200px;
+    height: 25px;
+    display: flexbox;
+    justify-content: center;
+    position:absolute;
+    top: 10px;
+    right: 20px;
+
+}
+.navmenuitems {
+width: 100%;
+background-color: white;
+
+}
+.topnavavbox{
+text-align: center;
+padding-left: 15px;
+display : flex;
+cursor: pointer;
+color: blue;
+
+}
+
+.navtext {
+display: flex;
+background-color: whitesmoke;
+justify-content: start;
+align-items: center;
+list-style: none;
+height: 45px;
+}
+
+.navtext a,.navtext p {
+text-decoration:none ;
+color: #dcc5c5;
+font-size: 15px;
+width: 100%;
+height: 100%;
+display: flex;
+align-items: center;
+padding: 0 16px;
+border-radius: 0px;
+}
+
+.navtext a:hover {
+background-color: lightgray;
+
+}
+.name {
+    padding-left: 4px;
+    padding-right: 4px;
+}

@@ -1,0 +1,22 @@
+.input {
+    box-sizing: border-box;
+    height: 32px;
+    background: #FFFFFF;
+    border: 0.5px solid #767A81;
+    border-radius: 4px;
+}
+
+.label{
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    display: flex;
+    align-items: flex-end;
+    color: #353B47;
+    flex: none;
+    order: 0;
+    align-self: stretch;
+    flex-grow: 0;
+}

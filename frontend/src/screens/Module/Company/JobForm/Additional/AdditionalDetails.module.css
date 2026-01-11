@@ -1,0 +1,13 @@
+.text{
+    font-family: 'Lato';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #1B212D;
+}
+.btn{
+    background: #FFFFFF;
+    border: 1px solid #767A81;
+    border-radius: 2px;
+}
